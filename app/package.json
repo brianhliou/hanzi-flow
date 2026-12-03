@@ -17,7 +17,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@tailwindcss/postcss": "^4.1.14",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/react": "^19.2.2",
     "@vercel/analytics": "^1.5.0",
     "dexie": "^4.2.1",
