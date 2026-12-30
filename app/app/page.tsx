@@ -104,7 +104,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
             >
-              Brian Lou
+              Brian Liou
             </a>
           </p>
         </div>
