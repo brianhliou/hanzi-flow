@@ -105,10 +105,10 @@ def analyze_tone_distributions(syllables):
         # Count each character
         character_tones[tone_key] += len(chars_data)
 
-        # Weight by corpus frequency
+        # Weight by usage. corpus_freq repeats a character's whole count under each
+        # of its readings, so summing it counts polyphonic characters more than once.
         for char_info in chars_data:
-            corpus_freq = char_info.get('corpus_freq', 0)
-            frequency_tones[tone_key] += corpus_freq
+            frequency_tones[tone_key] += char_info.get('pinyin_freq', 0)
 
     return {
         'syllables': syllable_tones,
@@ -488,7 +488,7 @@ def print_summary_statistics(syllables, depth_counts, distributions):
     total_syllables = len(syllables)
     total_chars = sum(len(chars_data) for _, chars_data in syllables)
     total_corpus_freq = sum(
-        c.get('corpus_freq', 0)
+        c.get('pinyin_freq', 0)
         for _, chars_data in syllables
         for c in chars_data
     )

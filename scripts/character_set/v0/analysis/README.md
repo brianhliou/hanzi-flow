@@ -167,8 +167,8 @@ The Trie uses **character-level nodes** in **normalized tone3 format**:
 ### Character Distribution
 - **Total characters**: 5,002 (corpus frequency > 0)
 - **Character-syllable pairs**: 5,221 (accounting for polyphonic characters)
-- **Monophonic characters**: 91.8% (most characters have one pronunciation)
-- **Polyphonic characters**: 199 (3.8% of corpus characters)
+- **Monophonic characters**: 96.0% (most characters have one pronunciation)
+- **Polyphonic characters**: 199 (4.0% of corpus characters)
   - Most polyphonic: 著 (5 pronunciations), 的 (4), 和 (4), 一 (3)
 
 ## Top 20 Most Frequent Syllables

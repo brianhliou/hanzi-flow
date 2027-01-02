@@ -22,11 +22,11 @@ This analysis examines 1,161 unique pinyin syllables actually used in a corpus o
 ### Character Distribution
 - **5,002 total characters** appear in corpus
 - **5,221 character-syllable pairs** (some characters have multiple pronunciations)
-- **91.8% monophonic** - most characters have only one pronunciation in practice
-- **8.2% polyphonic** - 430 character-syllable pairs from polyphonic characters
+- **96.0% monophonic** - most characters have only one pronunciation in practice
+- **4.0% polyphonic** - 418 character-syllable pairs from polyphonic characters
 
 ### Polyphonic Characters
-- **199 polyphonic characters** (3.8% of all characters)
+- **199 polyphonic characters** (4.0% of all characters)
 - **Most polyphonic:** 著 (5 pronunciations), 的 (4), 和 (4), 一 (3)
 - **Example:** 的 appears 28,594 times total:
   - `de0`: 28,524 (99.8%) - particle usage
@@ -63,15 +63,15 @@ This analysis examines 1,161 unique pinyin syllables actually used in a corpus o
 ### By Corpus Frequency (weighted by actual usage)
 | Tone | Count | Percentage |
 |------|-------|------------|
-| Neutral | 86,632 | 8.4% |
-| Tone 1 | 212,405 | 20.5% |
-| Tone 2 | 202,617 | 19.6% |
-| Tone 3 | 207,082 | 20.0% |
-| Tone 4 | 326,895 | 31.6% |
+| Neutral | 75,197 | 9.5% |
+| Tone 1 | 156,884 | 19.9% |
+| Tone 2 | 131,021 | 16.6% |
+| Tone 3 | 178,310 | 22.6% |
+| Tone 4 | 246,839 | 31.3% |
 
-**Insight:** Neutral tone jumps to 8.4%! Common particles (的, 了, 地) are heavily used.
+**Insight:** Neutral tone jumps to 9.5%! Common particles (的, 了, 地) are heavily used.
 
-**Key Takeaway:** Tone 4 consistently most common across all measures. Neutral tone usage (8.4%) far exceeds its representation in the syllable inventory (2.2%), showing the outsized importance of grammatical particles in Chinese.
+**Key Takeaway:** Tone 4 consistently most common across all measures. Neutral tone usage (9.5%) far exceeds its representation in the syllable inventory (2.2%), showing the outsized importance of grammatical particles in Chinese.
 
 ---
 
@@ -146,7 +146,7 @@ This analysis examines 1,161 unique pinyin syllables actually used in a corpus o
 | 9 | you3 | 3 | 10,413 | 有 (to have) |
 | 10 | yi1 | 9 | 9,884 | 一 (one) |
 
-**Insight:** Top 10 syllables account for 194,807 occurrences (18.8% of all character instances). Function words and basic vocabulary dominate.
+**Insight:** Top 10 syllables account for 178,767 occurrences (22.7% of all character instances). Function words and basic vocabulary dominate.
 
 ### Least Common (frequency = 1)
 20 syllables appear exactly once in the entire corpus: a2, tuan1, tun3, kun3, kui3, en4, rang2, rui3, hong4, heng4, mao3, jiong3, jiao2, lang1, leng4, pou1, pei1, cuan1, chuai1, chuai4
@@ -157,12 +157,12 @@ This analysis examines 1,161 unique pinyin syllables actually used in a corpus o
 
 ### 1. Neutral Tone Discrepancy
 - **By syllables:** Only 2.2% (25 syllables)
-- **By usage:** 8.4% (86,632 instances)
+- **By usage:** 9.5% (75,197 instances)
 - **Why:** Extremely common particles (的, 了, 么, 吗) are neutral tone
 
 ### 2. Polyphonic Reality Check
 - **Theory:** Many characters have multiple pronunciations in dictionaries
-- **Practice:** Only 3.8% of corpus characters are actually polyphonic
+- **Practice:** Only 4.0% of corpus characters are actually polyphonic
 - **Example:** 的 has 4 pronunciations, but `de0` is used 99.8% of the time
 
 ### 3. Syllable Homophony
@@ -179,7 +179,7 @@ This analysis examines 1,161 unique pinyin syllables actually used in a corpus o
 ## Data Quality Notes
 
 - **Corpus:** 79,704 sentences from Tatoeba
-- **Total character instances:** 1,035,631
+- **Total character instances:** 788,251
 - **Frequency definitions:**
   - `pinyin_freq`: How many times THIS CHARACTER was pronounced with THIS SPECIFIC PINYIN
   - `corpus_freq`: How many times THIS CHARACTER appears total (all pronunciations)

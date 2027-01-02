@@ -16,8 +16,8 @@ Frequency Definitions:
 - pinyin_freq: How many times THIS CHARACTER was pronounced with THIS SPECIFIC PINYIN
 - corpus_freq: How many times THIS CHARACTER appears in total (across all pronunciations)
 
-For monophonic characters (91.8%), these are the same.
-For polyphonic characters (8.2%), corpus_freq is the sum of all pinyin_freq values.
+For monophonic characters (96.0%), these are the same.
+For polyphonic characters (4.0%), corpus_freq is the sum of all pinyin_freq values.
 
 Example - 的 (total: 28,594):
   de0:  pinyin_freq=28,524, corpus_freq=28,594 (particle - main usage)
